@@ -1,0 +1,14 @@
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.AssemblyInfoInputs.cache
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.AssemblyInfo.cs
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.csproj.CoreCompileInputs.cache
+C:\Users\pchoez\Documents\si\net\Ejercicio\bin\Debug\net10.0\Ejercicio.exe
+C:\Users\pchoez\Documents\si\net\Ejercicio\bin\Debug\net10.0\Ejercicio.deps.json
+C:\Users\pchoez\Documents\si\net\Ejercicio\bin\Debug\net10.0\Ejercicio.runtimeconfig.json
+C:\Users\pchoez\Documents\si\net\Ejercicio\bin\Debug\net10.0\Ejercicio.dll
+C:\Users\pchoez\Documents\si\net\Ejercicio\bin\Debug\net10.0\Ejercicio.pdb
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.dll
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\refint\Ejercicio.dll
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.pdb
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\Ejercicio.genruntimeconfig.cache
+C:\Users\pchoez\Documents\si\net\Ejercicio\obj\Debug\net10.0\ref\Ejercicio.dll
